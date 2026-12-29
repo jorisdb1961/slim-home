@@ -315,8 +315,8 @@
       if (l === 'en') el.textContent = el.dataset.en; else el.innerHTML = NL.get(el);
     });
     var a = $('#f-bericht'); a.dataset.nl = a.dataset.nl || a.placeholder; a.placeholder = l === 'en' ? a.dataset.enPh : a.dataset.nl;
-    document.title = l === 'en' ? 'Slim-Home | Smart home installation in Noord-Holland' : titleNl;
-    desc.content = l === 'en' ? 'Slim-Home makes your home smart: Home Assistant installation with devices from IKEA to Philips Hue. Fixed price from €399, across Noord-Holland.' : descNl;
+    document.title = l === 'en' ? 'Slim-Home | Smart home installation in Noord-Holland and beyond' : titleNl;
+    desc.content = l === 'en' ? 'Slim-Home makes your home smart: Home Assistant installation with devices from IKEA to Philips Hue. Fixed price from €399, in Noord-Holland and beyond.' : descNl;
     $$('[data-lang-btn]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.langBtn === l); });
     onLang.forEach(function (f) { f(); });
     writeSay(SCENES[current].clock, t(SCENES[current].say)); syncHots(); requestAnimationFrame(function () { scenePill(); spy(); });
